@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/dineOS/static/css/main.a0ce3aec.css",
+    "main.js": "/dineOS/static/js/main.9ad97746.js",
+    "index.html": "/dineOS/index.html",
+    "main.a0ce3aec.css.map": "/dineOS/static/css/main.a0ce3aec.css.map",
+    "main.9ad97746.js.map": "/dineOS/static/js/main.9ad97746.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a0ce3aec.css",
+    "static/js/main.9ad97746.js"
+  ]
+}
